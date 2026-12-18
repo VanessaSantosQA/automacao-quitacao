@@ -36,7 +36,7 @@ class LocalPaymentWriteDatabaseTest {
                         .buscarPorId(connection, idPagamento)
                         .orElseThrow(() ->
                                 new AssertionError(
-                                        "Pagamento nÃ£o encontrado no banco."
+                                        "Pagamento não encontrado no banco."
                                 )
                         );
 

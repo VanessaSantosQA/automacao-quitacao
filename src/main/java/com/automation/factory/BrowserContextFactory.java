@@ -7,7 +7,7 @@ import com.microsoft.playwright.BrowserContext;
 public final class BrowserContextFactory {
 
     private BrowserContextFactory() {
-        // Impede instanciaÃ§Ã£o.
+        // Impede instanciação.
     }
 
     public static BrowserContext criarContexto(Browser browser) {

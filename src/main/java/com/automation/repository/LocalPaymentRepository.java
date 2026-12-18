@@ -49,7 +49,7 @@ public class LocalPaymentRepository {
 
                 if (!chaves.next()) {
                     throw new SQLException(
-                            "SQL Server nÃ£o retornou o IdPagamento."
+                            "SQL Server não retornou o IdPagamento."
                     );
                 }
 

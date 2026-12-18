@@ -3,7 +3,7 @@ package com.automation.config;
 public final class DatabaseConfig {
 
     private DatabaseConfig() {
-        // Impede instanciaÃ§Ã£o.
+        // Impede instanciação.
     }
 
     public static String getUrl() {

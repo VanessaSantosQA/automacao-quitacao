@@ -41,7 +41,7 @@ class SimularQuitacaoServiceTest {
                             <con:SimularQuitacaoAntecipadaResult>
                                 <con:CodRetorno>0</con:CodRetorno>
                                 <con:DescricaoRetorno>
-                                    SimulaÃ§Ã£o realizada com sucesso
+                                    Simulação realizada com sucesso
                                 </con:DescricaoRetorno>
                                 <con:ValorMinimo>450.30</con:ValorMinimo>
                                 <con:ValorTotal>1580.90</con:ValorTotal>
@@ -85,7 +85,7 @@ class SimularQuitacaoServiceTest {
 
         assertThat(response.getDescricaoRetorno())
                 .isEqualTo(
-                        "SimulaÃ§Ã£o realizada com sucesso"
+                        "Simulação realizada com sucesso"
                 );
 
         assertThat(response.getValorMinimo())
@@ -121,7 +121,7 @@ class SimularQuitacaoServiceTest {
                         IllegalStateException.class
                 )
                 .hasMessageContaining(
-                        "status HTTP invÃ¡lido: 500"
+                        "status HTTP inválido: 500"
                 );
     }
 

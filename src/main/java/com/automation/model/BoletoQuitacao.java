@@ -13,17 +13,17 @@ public record BoletoQuitacao(
     public BoletoQuitacao {
         Objects.requireNonNull(
                 idBoleto,
-                "O IdBoleto nÃ£o pode ser nulo."
+                "O IdBoleto não pode ser nulo."
         );
 
         Objects.requireNonNull(
                 idConta,
-                "O IdConta nÃ£o pode ser nulo."
+                "O IdConta não pode ser nulo."
         );
 
         Objects.requireNonNull(
                 valor,
-                "O valor do boleto nÃ£o pode ser nulo."
+                "O valor do boleto não pode ser nulo."
         );
 
         if (valor.signum() <= 0) {
@@ -34,7 +34,7 @@ public record BoletoQuitacao(
 
         if (status == null || status.isBlank()) {
             throw new IllegalArgumentException(
-                    "O status do boleto nÃ£o pode ser vazio."
+                    "O status do boleto não pode ser vazio."
             );
         }
 

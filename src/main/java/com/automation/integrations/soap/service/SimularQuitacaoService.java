@@ -37,27 +37,27 @@ public final class SimularQuitacaoService {
     ) {
         this.soapClient = Objects.requireNonNull(
                 soapClient,
-                "O SoapClient nÃ£o pode ser nulo."
+                "O SoapClient não pode ser nulo."
         );
 
         this.builder = Objects.requireNonNull(
                 builder,
-                "O Builder nÃ£o pode ser nulo."
+                "O Builder não pode ser nulo."
         );
 
         this.responseParser = Objects.requireNonNull(
                 responseParser,
-                "O SoapResponseParser nÃ£o pode ser nulo."
+                "O SoapResponseParser não pode ser nulo."
         );
 
         this.endpoint = validarTexto(
                 endpoint,
-                "O endpoint SOAP nÃ£o pode ser vazio."
+                "O endpoint SOAP não pode ser vazio."
         );
 
         this.soapAction = validarTexto(
                 soapAction,
-                "A SOAP Action nÃ£o pode ser vazia."
+                "A SOAP Action não pode ser vazia."
         );
     }
 
@@ -92,14 +92,14 @@ public final class SimularQuitacaoService {
     ) {
         Objects.requireNonNull(
                 httpResponse,
-                "A resposta HTTP nÃ£o pode ser nula."
+                "A resposta HTTP não pode ser nula."
         );
 
         int statusCode = httpResponse.statusCode();
 
         if (statusCode < 200 || statusCode >= 300) {
             throw new IllegalStateException(
-                    "A simulaÃ§Ã£o SOAP retornou status HTTP invÃ¡lido: "
+                    "A simulação SOAP retornou status HTTP inválido: "
                             + statusCode
             );
         }
