@@ -7,7 +7,7 @@ public record SimularQuitacaoRequest(
     public SimularQuitacaoRequest {
         if (idConta == null || idConta.isBlank()) {
             throw new IllegalArgumentException(
-                    "O IdConta nÃ£o pode ser vazio."
+                    "O IdConta não pode ser vazio."
             );
         }
 

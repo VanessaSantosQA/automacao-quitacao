@@ -14,12 +14,12 @@ public final class SimularQuitacaoBuilder {
 
         Objects.requireNonNull(
                 idConta,
-                "O IdConta nÃ£o pode ser nulo."
+                "O IdConta não pode ser nulo."
         );
 
         if (idConta.isBlank()) {
             throw new IllegalArgumentException(
-                    "O IdConta nÃ£o pode ser vazio."
+                    "O IdConta não pode ser vazio."
             );
         }
 
@@ -29,7 +29,7 @@ public final class SimularQuitacaoBuilder {
 
             if (arquivoXml == null) {
                 throw new IllegalStateException(
-                        "Template SOAP nÃ£o encontrado: " + TEMPLATE
+                        "Template SOAP não encontrado: " + TEMPLATE
                 );
             }
 

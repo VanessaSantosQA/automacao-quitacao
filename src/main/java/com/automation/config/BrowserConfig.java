@@ -4,7 +4,7 @@ package com.automation.config;
 public final class BrowserConfig {
 
     private BrowserConfig() {
-        // Impede instanciaÃ§Ã£o.
+        // Impede instanciação.
     }
 
     public static String getBrowser() {

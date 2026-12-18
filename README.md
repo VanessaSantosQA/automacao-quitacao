@@ -105,7 +105,12 @@ O projeto aborda validações relacionadas a:
 |---|---|
 | [Código-fonte](./src) | Implementação dos componentes e testes |
 | [Workflows](./.github/workflows) | Configurações de automação no GitHub |
-| [README técnico](#) | Detalhamento técnico apresentado abaixo |
+| [Como executar](./docs/getting-started.md) | Pré-requisitos, configuração e comandos |
+| [Arquitetura](./docs/architecture.md) | Camadas, padrões e fluxo de um teste |
+| [Fluxo de negócio](./docs/business-flow.md) | Etapas e cenários de pagamento validados |
+| [Modelo de domínio](./docs/domain-model.md) | Classes principais e como se relacionam |
+| [Base de conhecimento](./docs/knowledge.md) | Termos do negócio e técnicas de teste |
+| [Roadmap](./docs/roadmap.md) | O que está pronto e próximos passos |
 
 ---
 
@@ -133,6 +138,14 @@ Interesse em Quality Engineering, boas práticas de testes, automação e melhor
 
 ---
 
-## 📚 Documentação técnica detalhada
+## ⚡ Execução rápida
 
-<!-- Mantenha abaixo desta linha o restante da documentação original do projeto. -->
+```bash
+# Testes de unidade e regras de negócio
+mvn test -Dtest=ConfigReaderTest,SimularQuitacaoBuilderTest,SimularQuitacaoServiceTest,BoletoQuitacaoValidatorTest
+
+# Teste web da tela de quitação, sem janela
+mvn test -Dtest=QuitacaoWebTest -Dheadless=true
+```
+
+Passo a passo completo em [docs/getting-started.md](./docs/getting-started.md).

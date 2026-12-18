@@ -13,7 +13,7 @@ public final class BrowserFactory {
     private static final String CHROMIUM = "chromium";
 
     private BrowserFactory() {
-        // Impede instanciaÃ§Ã£o.
+        // Impede instanciação.
     }
 
     public static Browser criarBrowser(Playwright playwright) {
@@ -44,7 +44,7 @@ public final class BrowserFactory {
 
             default ->
                     throw new IllegalArgumentException(
-                            "Browser nÃ£o suportado: " + browserSelecionado
+                            "Browser não suportado: " + browserSelecionado
                     );
         };
     }

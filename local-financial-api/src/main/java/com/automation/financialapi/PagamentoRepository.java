@@ -52,7 +52,7 @@ public class PagamentoRepository {
 
         if (idGerado == null) {
             throw new IllegalStateException(
-                    "SQL Server nÃ£o retornou o IdPagamento."
+                    "SQL Server não retornou o IdPagamento."
             );
         }
 

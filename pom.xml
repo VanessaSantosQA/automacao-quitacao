@@ -12,7 +12,7 @@
     <version>1.0.0</version>
 
     <name>Automation Framework</name>
-    <description>Framework de AutomaÃƒÂ§ÃƒÂ£o Web, API, SOAP e Banco de Dados</description>
+    <description>Framework de Automação Web, API, SOAP e Banco de Dados</description>
 
     <properties>
 
@@ -215,7 +215,7 @@
 
             </plugin>
 
-            <!-- EXECUÃƒâ€¡ÃƒÆ’O DOS TESTES -->
+            <!-- EXECUÇÃO DOS TESTES -->
 
             <plugin>
 
@@ -230,7 +230,7 @@
 
                     <!--
                         Testes marcados com @Tag("external")
-                        nÃƒÂ£o executam na suÃƒÂ­te principal.
+                        não executam na suíte principal.
                     -->
                     <excludedGroups>external,integration</excludedGroups>
 

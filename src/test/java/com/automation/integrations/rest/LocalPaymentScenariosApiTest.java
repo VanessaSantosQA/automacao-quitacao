@@ -114,7 +114,7 @@ class LocalPaymentScenariosApiTest {
                         .buscarPorId(connection, idPagamento)
                         .orElseThrow(() ->
                                 new AssertionError(
-                                        "Pagamento nÃ£o encontrado para o cenÃ¡rio "
+                                        "Pagamento não encontrado para o cenário "
                                                 + cenario
                                 )
                         );
@@ -126,7 +126,7 @@ class LocalPaymentScenariosApiTest {
                         .isEqualTo(idFatura);
 
                 assertThat(pagamento.valorPagamento())
-                        .as("Valor do cenÃ¡rio " + cenario)
+                        .as("Valor do cenário " + cenario)
                         .isEqualByComparingTo(valorPagamento);
 
                 assertThat(pagamento.status())

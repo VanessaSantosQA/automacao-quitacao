@@ -15,7 +15,7 @@ public final class ScreenshotUtils {
             "target/screenshots";
 
     private ScreenshotUtils() {
-        // Impede instanciaÃ§Ã£o.
+        // Impede instanciação.
     }
 
     public static void capturar(Page page, String nomeTeste) {

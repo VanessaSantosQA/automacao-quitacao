@@ -94,7 +94,7 @@ class LocalQuitacaoBoletoApiDatabaseTest {
                         .buscarPorId(connection, idBoleto)
                         .orElseThrow(() ->
                                 new AssertionError(
-                                        "Boleto criado pela API nÃ£o foi encontrado no banco."
+                                        "Boleto criado pela API não foi encontrado no banco."
                                 )
                         );
 

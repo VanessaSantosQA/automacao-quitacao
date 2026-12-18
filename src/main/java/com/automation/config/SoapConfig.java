@@ -3,7 +3,7 @@ package com.automation.config;
 public final class SoapConfig {
 
     private SoapConfig() {
-        // Impede instanciaÃ§Ã£o.
+        // Impede instanciação.
     }
 
     public static String getEndpointConta() {

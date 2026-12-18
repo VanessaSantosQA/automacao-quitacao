@@ -57,7 +57,7 @@ class LocalPaymentApiDatabaseTest {
                         .buscarPorId(connection, idPagamento)
                         .orElseThrow(() ->
                                 new AssertionError(
-                                        "Pagamento criado pela API nÃ£o foi encontrado no banco."
+                                        "Pagamento criado pela API não foi encontrado no banco."
                                 )
                         );
 

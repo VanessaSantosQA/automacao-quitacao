@@ -14,13 +14,13 @@ public final class QuitacaoFlow {
 
     /**
      * Construtor usado pelos testes Web.
-     * NÃ£o cria nem carrega configuraÃ§Ãµes SOAP.
+     * Não cria nem carrega configurações SOAP.
      */
     public QuitacaoFlow(Page page) {
         this.quitacaoPage = new QuitacaoPage(
                 Objects.requireNonNull(
                         page,
-                        "A Page nÃ£o pode ser nula."
+                        "A Page não pode ser nula."
                 )
         );
 
@@ -28,7 +28,7 @@ public final class QuitacaoFlow {
     }
 
     /**
-     * Construtor usado quando o fluxo tambÃ©m precisa chamar SOAP.
+     * Construtor usado quando o fluxo também precisa chamar SOAP.
      */
     public QuitacaoFlow(
             QuitacaoPage quitacaoPage,
@@ -36,12 +36,12 @@ public final class QuitacaoFlow {
     ) {
         this.quitacaoPage = Objects.requireNonNull(
                 quitacaoPage,
-                "A QuitacaoPage nÃ£o pode ser nula."
+                "A QuitacaoPage não pode ser nula."
         );
 
         this.simulacaoService = Objects.requireNonNull(
                 simulacaoService,
-                "A SimularQuitacaoService nÃ£o pode ser nula."
+                "A SimularQuitacaoService não pode ser nula."
         );
     }
 
@@ -73,7 +73,7 @@ public final class QuitacaoFlow {
     private void validarServiceSoapConfigurada() {
         if (simulacaoService == null) {
             throw new IllegalStateException(
-                    "A SimularQuitacaoService nÃ£o foi configurada para esta Flow."
+                    "A SimularQuitacaoService não foi configurada para esta Flow."
             );
         }
     }

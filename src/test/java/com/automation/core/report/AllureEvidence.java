@@ -8,7 +8,7 @@ import java.nio.charset.StandardCharsets;
 public final class AllureEvidence {
 
     private AllureEvidence() {
-        // Impede instanciaÃ§Ã£o.
+        // Impede instanciação.
     }
 
     public static void anexarTexto(
