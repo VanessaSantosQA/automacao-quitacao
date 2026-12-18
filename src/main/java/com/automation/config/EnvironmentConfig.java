@@ -14,7 +14,8 @@ public final class EnvironmentConfig {
         }
 
         if (environment == null || environment.isBlank()) {
-            environment = ConfigReader.get("environment");
+            // Sem ambiente informado, usa o mesmo padrão do ConfigReader ("test").
+            environment = ConfigReader.getOptional("environment", "test");
         }
 
         return environment.trim().toLowerCase();
