@@ -34,7 +34,8 @@ jobs:
           test
   web-tests:
     name: Web Tests (Playwright)
-    runs-on: ubuntu-latest
+    # Playwright ainda não suporta o Ubuntu 26.04 (ubuntu-latest)
+    runs-on: ubuntu-24.04
     needs: unit-tests
 
     steps:
